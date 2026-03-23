@@ -1,0 +1,25 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.cache
+*.resharper
+
+# Others
+*.ncb
+*.sdf
+*.opensdf
+*.tss
+_ReSharper*/
